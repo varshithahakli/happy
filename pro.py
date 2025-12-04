@@ -1,0 +1,2 @@
+print("cutie")
+print("hiiii")
